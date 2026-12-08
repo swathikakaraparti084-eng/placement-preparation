@@ -1,0 +1,8 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.class
+out/
+# user's saved data (remove this line if you want to commit sample data)
+data/
